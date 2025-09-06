@@ -15,6 +15,7 @@ const Chat = ({ user, selectedRecruiter }) => {
         if (user && selectedRecruiter) {
             socket.emit("join", user._id);
             fetchMessages();
+            // helli
         }
 
         socket.on("receiveMessage", (message) => {
